@@ -13,6 +13,8 @@
 ***
 | MeSH AR                         | LCSH AR                                                                            |
 |---------------------------------|------------------------------------------------------------------------------------|
-| <br />  | 010__$a sh2016002601<br /> 150__$a Iron in human nutrition<br /> 750_2$8 1 $w b $i Broader mapping $a Iron $0 (DNLM)D009747 $4 BM $5 IEN-M<br />750_2$8 1 $w b $i Broader mapping $a Nutritional Physiological Phenomena $0 (DNLM)D009747 $4 BM $5 IEN-M<br />788_2$i Search also under the Medical Subject Headings used together in the same record: $a Iron $i and $a Nutritional Physiological Phenomena $5 IEN-M<br /> | There is no reciprocal mapping of the two MeSH headings to the LCSH heading. | Two MeSH headings mapped to one LCSH heading. The Two MeSH headings are combined with a Boolean AND operator to make them equivalent to the LCSH heading as stated in the 788 complex reference field. | 
+| _There is no reciprocal mapping of the two MeSH headings to the LCSH heading._  | 010__$a sh2016002601<br /> 150__$a Iron in human nutrition<br /> 750_2$8 1 $w b $i Broader mapping $a Iron $0 (DNLM)D009747 $4 BM $5 IEN-M<br />750_2$8 1 $w b $i Broader mapping $a Nutritional Physiological Phenomena $0 (DNLM)D009747 $4 BM $5 IEN-M<br />788_2$i Search also under the Medical Subject Headings used together in the same record: $a Iron $i and $a Nutritional Physiological Phenomena $5 IEN-M<br /> | 
+
+Two MeSH headings mapped to one LCSH heading. The Two MeSH headings are combined with a Boolean AND operator to make them equivalent to the LCSH heading as stated in the 788 complex reference field.
 
 ***
