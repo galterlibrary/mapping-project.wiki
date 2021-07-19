@@ -1,5 +1,7 @@
 The goal of this project is to map equivalent subject headings in the two systems and enter the mapping data into authority records. However, in some cases there may be no equivalence between two subject headings, but there is a close correspondence, and consequently the two headings might be mapped.
 
+Please note the following procedures are specific to the Alma ILS and use Galter's library code, but can be applied more broadly to other systems and libraries with access to MeSH and LCSH authority data.
+
 ## Policies and Guidelines:
 1. Only topical headings are mapped. LCSH Genre/Form terms, MeSH publication types, name headings and geographic headings used as subjects are not mapped.
 2. Main heading/subheading combinations in one system are not mapped to equivalent main heading/subheading combinations in the other system. (E.g., the LCSH heading, Cancer—Treatment, is not mapped to the corresponding MeSH heading, Neoplasms—therapy. Only the main LCSH heading, Cancer, and the MeSH main heading, Neoplasms, are mapped.)
@@ -15,11 +17,11 @@ The goal of this project is to map equivalent subject headings in the two system
     2. Select the appropriate vocabulary codes, MeSH or LCSH
     3. Click the edit button
 2. Edit the MeSH authority record in the IZ.
-    1. In the MeSH Browser find the MeSH heading’s broader and narrower terms in the MeSH Tree Structures.
-    2. Add the broader and narrower MeSH terms in 550 fields to the authority record with the appropriate $w control fields, $w g for a broader term, and $w h for a narrower term.
+    1. In the MeSH Browser find the MeSH heading’s broader and narrower terms in the MeSH Tree Structures (optional).
+    2. Add the broader and narrower MeSH terms in 550 fields to the authority record with the appropriate $w control fields, $w g for a broader term, and $w h for a narrower term (optional).
     3. If necessary, add the MeSH heading as a broader or narrower term to its corresponding broader or narrower terms.
     4. Add the equivalent LCSH heading(s) in 750 fields (with the appropriate indicators and subfields) to the MeSH authority record.
-    5. Copy the 150 field from the LCSH authority record and paste it into the MeSH authority record, and make the following changes.
+    5. Copy the 150 field from the LCSH authority record and paste it into the MeSH authority record, and make the following changes:
     6. Change the 150 field to a 750 field with indicator 2 =0.
     7. Add subfield $0 with the LCSH identifier (the LCSH control number prefaced by (DLC)) to the 750 field.
     8. Add subfield $5 IEN-M to the 750 field
