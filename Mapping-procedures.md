@@ -49,7 +49,7 @@ Please note the following procedures are specific to the Alma ILS and use Galter
     1. The LCSH Main heading is entered into a 750 field in the MeSH authority record.
     2. The LCSH subheading is entered into a 780 field in the MeSH authority record.
     3. A reference note is entered into a 788 field in the MeSH authority record.
-3. A heading in one system does not have an equivalent heading in the other system, and the headings can not be related using the syndetic structures of the two systems, but there is still a “close” relationship between the two headings. (E.g., the LCSH heading,Teeth, is related to the MsH heading Tooth, but the relationship should not be considered an equivalent relationship.)
+3. A heading in one system does not have an equivalent heading in the other system, and the headings can not be related using the syndetic structures of the two systems, but there is still a “close” relationship between the two headings. (E.g., the LCSH heading,Teeth, is related to the MeSH heading Tooth, but the relationship should not be considered an equivalent relationship.)
     1. The two headings are mapped and the mapping data is entered into the 750 fields of the authority records.
     2. Relationship information is then entered into subfields $i and $4 in the 750 fields.
     3. Note, if headings in the two systems are equivalent, subfields $i and $4 are not used to record this type of relationship.
