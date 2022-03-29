@@ -1,0 +1,23 @@
+Please add your mapping questions here, and feel free to chime in with any commentary. Please initial your questions and comments, and add a horizontal rule between questions, and add new questions to the top of the list. We can revisit these conventions as needed.
+
+
+***
+Question: 2021 MeSH revision Social Distance/Psychological Distance (GWN)
+
+Both MH OLD = Social Distance [] and MH NEW = Psychological Distance have a unique ID of D012929, but the Mesh Browser entry for Psychological Distance (https://id.nlm.nih.gov/mesh/D012929.html) does not contain any reference to “Social Distance” as a former term. The Public and History notes just say “69.” Since I’m still learning MeSH and this seems odd to me, but maybe it’s not?
+
+My questions then are:
+1.	Should the Public and History notes say something different, and include a reference to “Social Distance” as a former preferred term?
+2.	Has the scope of this term changed enough that we should consider remapping? (Old scope note for “Social Distance” as it is in our Alma IZ: “The degree of closeness or acceptance an individual or group feels toward another individual or group.” New scope note in MeSH browser: “The degree of a person's detachment from emotional involvement with people or situations.(APA Thesaurus of Psychological Index Terms accessed 12/29/2020)”
+
+Comments:
+(from SRW)
+The issue was “social distance” in COVID-19 articles often meant “physical distancing” and not social (psychological) distance construct. 
+Therefore we decided as a group “social distance” as an ET would be not helpful. HN change sounds the best bet at this point.
+
+Suggested mapping
+LCSH                                                                       MeSH
+	Social distance                                               Psychological Distance
+	Social distancing (Public health)                             Physical Distancing
+
+***
