@@ -1,6 +1,6 @@
 | MeSH AR                         | LCSH AR                                                                            |
 |---------------------------------|------------------------------------------------------------------------------------|
-| 035__$a(DNLM)D007674150<br />150__$a Kidney Diseases<br />750_0$a Kidneys $x Diseases $0 (DLC)sh 85072261 $5 IEN-M  |  010__$a sh 85072261<br />150__$a Kidneys $x Diseases<br /> 750_2$a Kidney Diseases $0 (DNLM)D007674 $5 IEN |
+| 035__$a(DNLM)D007674150<br />150__$a Kidney Diseases<br />750_0$a Kidneys $x Diseases $0 (DLC)sh 85072261 $5 IEN-M  |  010__$a sh 85072261<br />150__$a Kidneys $x Diseases<br /> 750_2$a Kidney Diseases $0 (DNLM)D007674 $5 IEN-M |
 | One to one reciprocal mapping. MeSH phrase heading mapped to an LCSH main heading/subheading combination | One to one reciprocal mapping. LCSH main heading/subheading combination mapped to a MeSH phrase heading. |
 
 ***
