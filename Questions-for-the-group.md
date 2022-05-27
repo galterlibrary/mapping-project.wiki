@@ -1,19 +1,19 @@
 Please add your mapping questions here, and feel free to chime in with any commentary. Please initial your questions and comments, and add a horizontal rule between questions, and add new questions to the top of the list. We can revisit these conventions as needed.
 
 ***
-Questions from 2021 new MeSH E-F (GWN)
+### Questions from 2021 new MeSH E-F (GWN)
 Mostly I'm looking to double check some of my decisions, especially when I decided there wasn't a good LSCH match:
-MH  - Elevated Plus Maze Test -> NO MATCH
-MH  - Embolic Stroke -> NO MATCH
-MH  - Exiguobacterium -> NO MATCH (use broader term for LSCH Gram-negative bacteria?)
-MH  - Fonsecaea -> NO MATCH
-MH  - Food Deserts -> NO MATCH (map to Broader LSCH Food security?) (Note: mapped Food Security -> Food security already)
-MH  - Food Insecurity -> NO MATCH (map to Broader LSCH Food security?) (Note: mapped Food Security -> Food security already)
-MH  - Functional Status -> NO MATCH (Health status indicators was closest in LCSH, but that is already a 1:1 term in MeSH)
-MH  - Fungal Genus Humicola -> NO MATCH
+* MH  - Elevated Plus Maze Test -> NO MATCH
+* MH  - Embolic Stroke -> NO MATCH
+* MH  - Exiguobacterium -> NO MATCH (use broader term for LSCH Gram-negative bacteria?)
+* MH  - Fonsecaea -> NO MATCH
+* MH  - Food Deserts -> NO MATCH (map to Broader LSCH Food security?) (Note: mapped Food Security -> Food security already)
+* MH  - Food Insecurity -> NO MATCH (map to Broader LSCH Food security?) (Note: mapped Food Security -> Food security already)
+* MH  - Functional Status -> NO MATCH (Health status indicators was closest in LCSH, but that is already a 1:1 term in MeSH)
+* MH  - Fungal Genus Humicola -> NO MATCH
 
 ***
-Question: 2021 MeSH revision Social Distance/Psychological Distance (GWN)
+### Question: 2021 MeSH revision Social Distance/Psychological Distance (GWN)
 
 Both MH OLD = Social Distance [] and MH NEW = Psychological Distance have a unique ID of D012929, but the Mesh Browser entry for Psychological Distance (https://id.nlm.nih.gov/mesh/D012929.html) does not contain any reference to “Social Distance” as a former term. The Public and History notes just say “69.” Since I’m still learning MeSH and this seems odd to me, but maybe it’s not?
 
