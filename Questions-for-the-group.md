@@ -1,7 +1,7 @@
 Please add your mapping questions here, and feel free to chime in with any commentary. Please initial your questions and comments, and add a horizontal rule between questions, and add new questions to the top of the list. We can revisit these conventions as needed.
 
 ***
-### Questions from 2021 new MeSH E-F, G-I, J-L (GWN)
+### Questions from 2021 new MeSH E-F, G-I, J-L (GWN) (NOTE: moved to Issues - please reply there)
 Mostly I'm looking to double check some of my decisions, especially when I decided there wasn't a good LSCH match:
 * MH  - Elevated Plus Maze Test -> NO MATCH
 * MH  - Embolic Stroke -> NO MATCH
